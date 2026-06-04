@@ -1,0 +1,13 @@
+version: "3"
+
+services:
+  application:
+    image: springjar
+    container_name: spring-container
+    environment:
+      - SERVER_PORT=9090
+    ports:
+      - "8081:9090"
+
+
+
